@@ -44,8 +44,9 @@ Research guidance:
 
 (# Equal contribution, \* Corresponding author)
 
-Ordered by first publication or preprint posting date (newest first).
+Published papers, accepted manuscripts, and preprints (newest first).
 
+- **IGAR: Latent Editing with Inversion Guidance for Invisible Image Watermark Removal under Quality Constraints** — Huaike Yu, **Jidong Yang**, Qi Li, Yuantian Miao, Chunpeng Wang. *IEEE Signal Processing Letters*, accepted for publication (2026); final publication details pending.
 - [**Where Does the Watermark Hide? Push-Pull Disentanglement for Invisible Watermark Removal**](https://arxiv.org/abs/2609.31722) — **Jidong Yang**, Huaike Yu, Qi Li, Chunpeng Wang, Yuantian Miao, Suo Gao, Xiao Chen. *arXiv preprint arXiv:2609.31722* (2026-09-22).
 - [**Invisible Image Watermark Attacks: A Survey**](https://www.preprints.org/manuscript/202609.1697/v1) — **Jidong Yang**, Qi Li, Huaike Yu, Xiaoyu Wang, Chunpeng Wang, Bin Ma, Suo Gao, Jinwei Wang, Xiaolong Li. *Preprints.org* (2026-09-20).
 - [**Style as Cover: Deep Image Steganography via Stylized Transmission**](https://arxiv.org/abs/2609.22392) — Qi Li, **Jidong Yang**\*, Huaike Yu, Chunpeng Wang, Suo Gao, Herbert Ho-Ching Iu, Yuantian Miao, Bin Ma, Xiao Chen. *arXiv preprint arXiv:2609.22392* (2026-09-18).

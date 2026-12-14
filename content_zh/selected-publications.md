@@ -1,5 +1,11 @@
 (# Equal contribution, \* Corresponding author)
 
+### IGAR: Latent Editing with Inversion Guidance for Invisible Image Watermark Removal under Quality Constraints
+
+Huaike Yu, **Jidong Yang**, Qi Li, Yuantian Miao, Chunpeng Wang
+
+*IEEE Signal Processing Letters* · **2026 年已录用，待正式出版**
+
 ### [Invisible Image Watermark Attacks: A Survey](https://www.preprints.org/manuscript/202609.1697/v1)
 
 **Jidong Yang**, Qi Li, Huaike Yu, Xiaoyu Wang, Chunpeng Wang, Bin Ma, Suo Gao, Jinwei Wang, Xiaolong Li

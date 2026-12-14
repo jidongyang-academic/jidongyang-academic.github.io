@@ -1,4 +1,4 @@
 type = "publication"
 title = "Publications"
-description = "Published papers and preprints, ordered by first publication or preprint posting date (newest first). † Corresponding author."
+description = "Published papers, accepted manuscripts, and preprints (newest first). † Corresponding author."
 source = "publications.bib"

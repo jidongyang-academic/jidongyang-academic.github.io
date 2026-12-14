@@ -1,3 +1,6 @@
+**2026-11**\
+我们的论文“IGAR: Latent Editing with Inversion Guidance for Invisible Image Watermark Removal under Quality Constraints”已被 *IEEE Signal Processing Letters* 录用，待正式出版。
+
 **2026-09**\
 **基于扩散模型架构的水印攻击方法**获专利授权（ZL 2026 1 0943798.6）。
 

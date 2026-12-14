@@ -2,6 +2,14 @@
 
 [下载论文 BibTeX](/publications.bib)
 
+### IGAR: Latent Editing with Inversion Guidance for Invisible Image Watermark Removal under Quality Constraints
+
+Huaike Yu, **Jidong Yang**, Qi Li, Yuantian Miao, Chunpeng Wang
+
+*IEEE Signal Processing Letters* · **2026 年已录用，待正式出版**
+
+---
+
 ### [Where Does the Watermark Hide? Push-Pull Disentanglement for Invisible Watermark Removal](https://arxiv.org/abs/2609.31722)
 
 **Jidong Yang**, Huaike Yu, Qi Li, Chunpeng Wang, Yuantian Miao, Suo Gao, Xiao Chen

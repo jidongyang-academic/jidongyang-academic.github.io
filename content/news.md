@@ -1,3 +1,6 @@
+**2026-11**\
+Our paper “IGAR: Latent Editing with Inversion Guidance for Invisible Image Watermark Removal under Quality Constraints” has been accepted for publication in *IEEE Signal Processing Letters*.
+
 **2026-09**\
 Patent granted for **Watermark Attack Method Based on a Diffusion Model Architecture (基于扩散模型架构的水印攻击方法)** (ZL 2026 1 0943798.6).
 
